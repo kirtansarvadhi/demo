@@ -2,3 +2,4 @@ This is the Animal file
 tiger text added
 Lion text added
 dog added in animal.txt
+Cat added in Animal.txt
